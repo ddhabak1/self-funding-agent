@@ -1,68 +1,68 @@
 {
   "styles": {
     "shock_stat": {
-      "count": 28446,
-      "reward": 48490.299999990726
+      "count": 29040,
+      "reward": 49497.63999998989
     },
     "mistake_warning": {
-      "count": 1682,
-      "reward": 2824.219999999929
+      "count": 1721,
+      "reward": 2890.2199999999234
     },
     "before_after": {
-      "count": 1170,
-      "reward": 1941.7000000000105
+      "count": 1206,
+      "reward": 2001.5200000000114
     },
     "myth_bust": {
-      "count": 979,
-      "reward": 1636.7400000000055
+      "count": 1006,
+      "reward": 1681.3800000000058
     },
     "countdown": {
-      "count": 9498,
-      "reward": 16255.879999999246
+      "count": 9976,
+      "reward": 17071.23999999942
     },
     "question_hook": {
-      "count": 2148,
-      "reward": 3523.359999999928
+      "count": 2199,
+      "reward": 3606.3999999999232
     },
     "secret_reveal": {
-      "count": 3612,
-      "reward": 6136.579999999809
+      "count": 3680,
+      "reward": 6251.459999999803
     },
     "price_shock": {
-      "count": 2191,
-      "reward": 3722.7399999999125
+      "count": 2245,
+      "reward": 3814.9599999999064
     }
   },
   "categories": {
     "beauty": {
-      "count": 16815,
-      "reward": 30797.819999998766
+      "count": 17267,
+      "reward": 31625.339999998727
     },
     "grooming": {
-      "count": 8110,
-      "reward": 14111.399999998497
+      "count": 8332,
+      "reward": 14497.679999998449
     },
     "kitchen": {
-      "count": 15708,
-      "reward": 24830.15999999899
+      "count": 16145,
+      "reward": 25520.77999999896
     },
     "decor": {
-      "count": 7818,
-      "reward": 12352.439999999491
+      "count": 8036,
+      "reward": 12696.879999999475
     },
     "men's grooming": {
-      "count": 639,
-      "reward": 1265.219999999999
+      "count": 648,
+      "reward": 1283.039999999999
     },
     "kitchen & cookware": {
-      "count": 424,
-      "reward": 771.6799999999986
+      "count": 430,
+      "reward": 782.5999999999985
     },
     "smart home accessories": {
-      "count": 212,
-      "reward": 402.79999999999876
+      "count": 215,
+      "reward": 408.4999999999987
     }
   },
-  "updated": "2026-11-30T01:02:59.174674+00:00",
-  "generation": 222
+  "updated": "2026-12-01T08:51:19.334913+00:00",
+  "generation": 225
 }
