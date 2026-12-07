@@ -1,73 +1,73 @@
 {
-  "ts": "2026-12-06T00:45:14.032040+00:00",
-  "generation": 237,
-  "assets_seen": 474,
+  "ts": "2026-12-07T00:52:57.334820+00:00",
+  "generation": 240,
+  "assets_seen": 480,
   "best_styles": [
     [
       "countdown",
       1.71,
-      12051
+      12610
     ],
     [
       "shock_stat",
       1.704,
-      31427
+      32024
     ],
     [
       "price_shock",
       1.7,
-      2461
+      2515
     ]
   ],
   "weak_styles": [
     [
       "myth_bust",
-      1.67,
-      1114
+      1.669,
+      1141
     ],
     [
       "before_after",
       1.66,
-      1350
+      1386
     ],
     [
       "question_hook",
       1.639,
-      2403
+      2454
     ]
   ],
   "best_categories": [
     [
       "men's grooming",
       1.98,
-      684
+      693
     ],
     [
       "smart home accessories",
       1.9,
-      227
+      230
     ],
     [
       "beauty",
       1.831,
-      19135
+      19617
     ]
   ],
   "weak_categories": [
     [
       "grooming",
       1.74,
-      9250
+      9487
     ],
     [
       "kitchen",
       1.581,
-      17953
+      18420
     ],
     [
       "decor",
       1.58,
-      8938
+      9171
     ]
   ],
   "video": {
@@ -75,8 +75,8 @@
     "avg_opportunity": 76.5
   },
   "post_only": {
-    "count": 472,
-    "avg_opportunity": 69.701
+    "count": 478,
+    "avg_opportunity": 69.699
   },
   "guidance": "lean into men's grooming, smart home accessories, beauty; favor hooks that Frame it as a fast top-3 countdown of picks; avoid over-using the myth bust angle."
 }
