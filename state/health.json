@@ -1,5 +1,5 @@
 {
-  "ts": "2026-12-08T06:22:51.756916+00:00",
+  "ts": "2026-12-08T17:59:12.421345+00:00",
   "healthy": true,
   "checks": {
     "llm": {
@@ -14,7 +14,7 @@
       "circuit_open": false
     },
     "disk": {
-      "free_gb": 87.25,
+      "free_gb": 83.82,
       "ok": true
     },
     "site": {
