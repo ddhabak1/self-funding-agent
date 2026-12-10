@@ -6358,5 +6358,83 @@
     "manual_link": false,
     "created": "2026-12-09T04:01:49.706492+00:00",
     "logged": "2026-12-09T04:01:50.037749+00:00"
+  },
+  {
+    "id": "cb116cc12623",
+    "product": "Vitamin C face serum",
+    "category": "beauty",
+    "style": "countdown",
+    "opportunity": 81.0,
+    "video": null,
+    "image": "media/vitamin-c-face-serum-countdown/thumbnail.jpg",
+    "buy_url": "https://www.amazon.in/s?k=vitamin+c+face+serum&tag=dipankarsstor-21",
+    "manual_link": false,
+    "created": "2026-12-10T08:02:54.768992+00:00",
+    "logged": "2026-12-10T08:02:55.606146+00:00"
+  },
+  {
+    "id": "fe4ea3b783ef",
+    "product": "Beard trimmer kit",
+    "category": "grooming",
+    "style": "countdown",
+    "opportunity": 72.0,
+    "video": null,
+    "image": "media/beard-trimmer-kit-countdown/thumbnail.jpg",
+    "buy_url": "https://www.amazon.in/s?k=beard+trimmer+for+men&tag=dipankarsstor-21",
+    "manual_link": false,
+    "created": "2026-12-10T08:02:55.665607+00:00",
+    "logged": "2026-12-10T08:02:56.409584+00:00"
+  },
+  {
+    "id": "1294bf24fa23",
+    "product": "Air fryer 4L",
+    "category": "kitchen",
+    "style": "countdown",
+    "opportunity": 72.0,
+    "video": null,
+    "image": "media/air-fryer-4l-countdown/thumbnail.jpg",
+    "buy_url": "https://www.amazon.in/s?k=air+fryer+4+litre&tag=dipankarsstor-21",
+    "manual_link": false,
+    "created": "2026-12-10T08:02:56.468766+00:00",
+    "logged": "2026-12-10T08:02:57.185535+00:00"
+  },
+  {
+    "id": "a89bc5853218",
+    "product": "Ceramic hair straightener",
+    "category": "beauty",
+    "style": "countdown",
+    "opportunity": 72.0,
+    "video": null,
+    "image": "media/ceramic-hair-straightener-countdown/thumbnail.jpg",
+    "buy_url": "https://www.amazon.in/s?k=hair+straightener&tag=dipankarsstor-21",
+    "manual_link": false,
+    "created": "2026-12-10T08:02:57.250059+00:00",
+    "logged": "2026-12-10T08:02:58.019852+00:00"
+  },
+  {
+    "id": "184bbf5f00ca",
+    "product": "LED strip lights",
+    "category": "decor",
+    "style": "countdown",
+    "opportunity": 64.0,
+    "video": null,
+    "image": "media/led-strip-lights-countdown/thumbnail.jpg",
+    "buy_url": "https://www.amazon.in/s?k=led+strip+lights+for+room&tag=dipankarsstor-21",
+    "manual_link": false,
+    "created": "2026-12-10T08:02:58.139602+00:00",
+    "logged": "2026-12-10T08:02:58.919427+00:00"
+  },
+  {
+    "id": "509d6129c8f7",
+    "product": "Non-stick cookware set",
+    "category": "kitchen",
+    "style": "countdown",
+    "opportunity": 56.0,
+    "video": null,
+    "image": "media/nonstick-cookware-set-countdown/thumbnail.jpg",
+    "buy_url": "https://www.amazon.in/s?k=non+stick+cookware+set&tag=dipankarsstor-21",
+    "manual_link": false,
+    "created": "2026-12-10T08:02:58.978837+00:00",
+    "logged": "2026-12-10T08:02:59.804347+00:00"
   }
 ]
