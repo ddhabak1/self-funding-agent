@@ -1,73 +1,73 @@
 {
-  "ts": "2026-12-12T10:02:32.094418+00:00",
-  "generation": 255,
+  "ts": "2026-12-13T07:52:57.581894+00:00",
+  "generation": 258,
   "assets_seen": 500,
   "best_styles": [
     [
       "countdown",
       1.708,
-      15643
+      16299
     ],
     [
       "shock_stat",
       1.703,
-      35010
+      35597
     ],
     [
       "price_shock",
       1.701,
-      2785
+      2839
     ]
   ],
   "weak_styles": [
     [
       "myth_bust",
-      1.668,
-      1276
+      1.667,
+      1303
     ],
     [
       "before_after",
       1.66,
-      1566
+      1602
     ],
     [
       "question_hook",
-      1.638,
-      2704
+      1.637,
+      2754
     ]
   ],
   "best_categories": [
     [
       "men's grooming",
       1.98,
-      738
+      747
     ],
     [
       "smart home accessories",
       1.9,
-      245
+      248
     ],
     [
       "beauty",
       1.831,
-      22088
+      22580
     ]
   ],
   "weak_categories": [
     [
       "grooming",
       1.74,
-      10712
+      10959
     ],
     [
       "kitchen",
       1.581,
-      20843
+      21338
     ],
     [
       "decor",
       1.58,
-      10381
+      10629
     ]
   ],
   "video": {
