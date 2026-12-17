@@ -1,54 +1,54 @@
 {
   "styles": {
     "shock_stat": {
-      "count": 37262,
-      "reward": 63427.219999978304
+      "count": 37784,
+      "reward": 64307.299999977564
     },
     "mistake_warning": {
-      "count": 2267,
-      "reward": 3814.219999999847
+      "count": 2306,
+      "reward": 3880.699999999841
     },
     "before_after": {
-      "count": 1720,
-      "reward": 2854.799999999959
+      "count": 1762,
+      "reward": 2924.0999999999544
     },
     "myth_bust": {
-      "count": 1389,
-      "reward": 2314.2399999999943
+      "count": 1419,
+      "reward": 2363.6199999999917
     },
     "countdown": {
-      "count": 18339,
-      "reward": 31314.460000003062
+      "count": 19044,
+      "reward": 32513.800000003368
     },
     "question_hook": {
-      "count": 2907,
-      "reward": 4756.759999999862
+      "count": 2958,
+      "reward": 4839.319999999858
     },
     "secret_reveal": {
-      "count": 4609,
-      "reward": 7806.0799999997125
+      "count": 4663,
+      "reward": 7895.839999999707
     },
     "price_shock": {
-      "count": 3004,
-      "reward": 5111.25999999982
+      "count": 3061,
+      "reward": 5208.699999999813
     }
   },
   "categories": {
     "beauty": {
-      "count": 24073,
-      "reward": 44083.55999998698
+      "count": 24571,
+      "reward": 44994.89999998604
     },
     "grooming": {
-      "count": 11708,
-      "reward": 20371.92000000188
+      "count": 11958,
+      "reward": 20806.92000000228
     },
     "kitchen": {
-      "count": 22837,
-      "reward": 36095.09999999466
+      "count": 23338,
+      "reward": 36886.51999999371
     },
     "decor": {
-      "count": 11379,
-      "reward": 17978.82000000107
+      "count": 11630,
+      "reward": 18375.400000001508
     },
     "men's grooming": {
       "count": 749,
@@ -63,6 +63,6 @@
       "reward": 476.8999999999979
     }
   },
-  "updated": "2026-12-16T08:55:56.944898+00:00",
-  "generation": 267
+  "updated": "2026-12-17T00:45:37.238464+00:00",
+  "generation": 270
 }
