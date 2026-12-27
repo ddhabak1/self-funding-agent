@@ -1,39 +1,39 @@
 {
-  "ts": "2026-12-26T22:38:10.390018+00:00",
-  "generation": 300,
+  "ts": "2026-12-27T22:48:00.184425+00:00",
+  "generation": 303,
   "assets_seen": 500,
   "best_styles": [
     [
       "countdown",
       1.705,
-      26954
+      27821
     ],
     [
       "price_shock",
       1.702,
-      3579
+      3618
     ],
     [
       "shock_stat",
       1.7,
-      42291
+      42696
     ]
   ],
   "weak_styles": [
     [
       "myth_bust",
       1.663,
-      1731
+      1761
     ],
     [
       "before_after",
       1.66,
-      2165
+      2198
     ],
     [
       "question_hook",
-      1.633,
-      3436
+      1.632,
+      3478
     ]
   ],
   "best_categories": [
@@ -50,24 +50,24 @@
     [
       "beauty",
       1.831,
-      29551
+      30049
     ]
   ],
   "weak_categories": [
     [
       "grooming",
       1.74,
-      14458
+      14708
     ],
     [
       "kitchen",
       1.58,
-      28348
+      28849
     ],
     [
       "decor",
       1.58,
-      14140
+      14391
     ]
   ],
   "video": {
