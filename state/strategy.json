@@ -1,54 +1,54 @@
 {
   "styles": {
     "shock_stat": {
-      "count": 43099,
-      "reward": 73253.65999998784
+      "count": 43501,
+      "reward": 73929.79999998881
     },
     "mistake_warning": {
-      "count": 2755,
-      "reward": 4647.959999999773
+      "count": 2791,
+      "reward": 4709.699999999767
     },
     "before_after": {
-      "count": 2231,
-      "reward": 3704.1599999999066
+      "count": 2264,
+      "reward": 3759.239999999903
     },
     "myth_bust": {
-      "count": 1791,
-      "reward": 2978.019999999957
+      "count": 1821,
+      "reward": 3027.8799999999537
     },
     "countdown": {
-      "count": 28691,
-      "reward": 48901.71999999114
+      "count": 29566,
+      "reward": 50385.39999999001
     },
     "question_hook": {
-      "count": 3517,
-      "reward": 5739.2799999998115
+      "count": 3554,
+      "reward": 5798.379999999808
     },
     "secret_reveal": {
-      "count": 5254,
-      "reward": 8892.01999999964
+      "count": 5302,
+      "reward": 8973.259999999635
     },
     "price_shock": {
-      "count": 3659,
-      "reward": 6228.639999999747
+      "count": 3698,
+      "reward": 6296.139999999741
     }
   },
   "categories": {
     "beauty": {
-      "count": 30547,
-      "reward": 55930.979999974734
+      "count": 31045,
+      "reward": 56842.31999997379
     },
     "grooming": {
-      "count": 14958,
-      "reward": 26026.92000000708
+      "count": 15208,
+      "reward": 26461.92000000748
     },
     "kitchen": {
-      "count": 29350,
-      "reward": 46383.55999998234
+      "count": 29851,
+      "reward": 47174.97999998139
     },
     "decor": {
-      "count": 14642,
-      "reward": 23134.360000006767
+      "count": 14893,
+      "reward": 23530.940000007206
     },
     "men's grooming": {
       "count": 749,
@@ -63,6 +63,6 @@
       "reward": 476.8999999999979
     }
   },
-  "updated": "2026-12-29T02:11:31.576750+00:00",
-  "generation": 306
+  "updated": "2026-12-30T00:04:44.025018+00:00",
+  "generation": 309
 }
