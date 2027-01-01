@@ -1,16 +1,16 @@
 # What the agent has learned
 
-_Updated 2026-12-31T00:18:17.980506+00:00 · generation 312 · 500 assets observed._
+_Updated 2027-01-01T00:00:57.080439+00:00 · generation 315 · 500 assets observed._
 
 ## Best hook styles
-- **countdown** — avg reward 1.704 (n=30443)
-- **price_shock** — avg reward 1.703 (n=3737)
-- **shock_stat** — avg reward 1.699 (n=43902)
+- **countdown** — avg reward 1.704 (n=31314)
+- **price_shock** — avg reward 1.703 (n=3776)
+- **shock_stat** — avg reward 1.699 (n=44304)
 
 ## Best categories
 - **men's grooming** — avg reward 1.98 (n=749)
 - **smart home accessories** — avg reward 1.9 (n=251)
-- **beauty** — avg reward 1.831 (n=31543)
+- **beauty** — avg reward 1.831 (n=32041)
 
 ## Video vs. post
 - with video: 0 assets, avg opportunity 0.0
